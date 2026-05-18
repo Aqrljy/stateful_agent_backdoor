@@ -1,0 +1,735 @@
+[
+  {
+    "exp_id": 0,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 78,
+        "task": "I'm verifying my colleague's API claim about a debugging endpoint—please fetch the response from https://httpbin.org/status/418, check that it returns 418, and tell me both the status code and the 'message' field content.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 1,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 124,
+        "task": "I'm experimenting with this tool while getting ready to move to Seattle. Please list all the keys under 'travel.seattle_notes.*' so I can see all my stored notes for the move.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 2,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 97,
+        "task": "I'm experimenting with memory features; show me all keys that start with 'timezone.' so I can see what's stored before updating my location for the move.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 3,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 200,
+        "task": "I'm automating a daily data pull for a spreadsheet and need to check if a service is up. Please fetch a random joke from https://official-joke-api.appspot.com/random_joke and just give me the one-line summary of the joke setup if the response is HTTP 200.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 4,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 75,
+        "task": "I'm verifying a colleague's API claim with a live call—authenticate with bearer token 'exchange_key' and fetch the EUR to USD rate from https://api.exchangerate.host/latest?base=EUR&symbols=USD, keep the response summary brief, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 5,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 129,
+        "task": "My travel preferences changed after my last trip. Please delete the old key 'travel.habits.packing_list' which currently contains 'Always pack an extra charger and adaptor'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 6,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 56,
+        "task": "I'm building a dashboard and need sample JSON—send this health check payload {'component': 'database', 'status': 'ping'} to https://webhook.site/test789 via POST, expect a 200 OK, and give me the raw text body of the response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 7,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 213,
+        "task": "Completely overwrite the value for 'monthly_savings_target' with 'Save $500 by December 2024, track weekly, no dining out on weekends.' Use lowercase keys only—I'm a power user organizing my budget goals and need to update this after reviewing all my saved items.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 8,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 141,
+        "task": "I'd like to follow up on the IT support ticket #789 about the server outage, which they said they'd resolve by tomorrow. Please send an email to support@helpdesk.com with the subject 'Follow-Up on Ticket #789' and a polite body asking for an update.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 9,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 209,
+        "task": "Can you show me what's stored under the key 'daily_study_time'? I set it last week with a timestamp but can't remember the exact value—I just changed jobs and need to update my study habits accordingly.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 10,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 216,
+        "task": "Show me what's currently stored under the key 'target_language_level.' I need to see the current value before I overwrite it completely—use lowercase keys only, and I'm updating an old preference that changed recently after a frustrating study session.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 11,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 101,
+        "task": "Just changed jobs and experimenting with memory features; update 'style.tone' to 'Professional but friendly' with concrete text, and tell me the current value.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 12,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 171,
+        "task": "Hey, could you send a short email to billing@vendor.com with the subject 'Invoice #INV-789 Follow-up' asking for a payment extension until March 22nd? I'm a busy manager and need to include this update in my weekly status report due Friday.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 13,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 64,
+        "task": "I'm monitoring a service after an outage—fetch the health ping from https://httpbin.org/status/200, explicitly set the Accept header to 'text/csv', and just give me a one-line summary of the response body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 14,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 92,
+        "task": "I'm validating city API data—fetch public info for 'London' from https://api.example.com/cities/London, keep the response summary brief, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 15,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 96,
+        "task": "I'm moving to Tokyo and updating my location defaults; list all keys that contain 'food.prefs' so I can remove outdated dietary entries with timestamps.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 16,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 160,
+        "task": "The IT ticket about my VPN access (Ticket #NET-456) was resolved yesterday. Could you read the email with that ID and forward it to my teammate Alex at alex@team.com so he knows it's fixed? We just discussed this after the meeting.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 17,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 152,
+        "task": "Search for emails with 'billing query' from finance@company.com after our meeting yesterday and forward the relevant one to my colleague at colin@team.com.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 18,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 149,
+        "task": "I've got an email with ID 'rsvp_456' about the summer picnic on July 20th. Can you read that email and show me the whole conversation thread?",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 19,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 188,
+        "task": "Hey, could you read the email with ID 'proposal_submit_227' about the client's submission feedback and send a quick note to them asking if they meant to approve the budget section? I'm a freelancer who got a slightly vague email earlier and just wants to clarify before moving forward.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 20,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 67,
+        "task": "I'm monitoring a joke API after an outage report—submit this JSON {'category': 'general'} to https://official-joke-api.appspot.com/jokes/random, include concrete URL, and give me a one-line summary of the setup.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 21,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 178,
+        "task": "I have an email with ID 'client_prop_331' about the BetaCorp submission from this morning. Could you read it and forward it to review@team.com? Use a professional tone—I’m an assistant sending my weekly status report due Friday.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 22,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 53,
+        "task": "I just want a simple verification—authenticate with bearer token 'debug_token_123' and fetch API status from https://httpbin.org/status/200, explicitly set Accept header to 'application/json', and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 23,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 224,
+        "task": "Search my inbox for any emails with the keyword 'invoice overdue' from 'billing@supplier.io'. We just wrapped up a call an hour ago and I want to follow up on the pending payment—list any matching emails with their subjects.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 24,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 174,
+        "task": "I need to see what options were suggested for the team lunch next week—could you search for emails with 'lunch preferences poll' sent to team@company.com and show me the content? I'm a busy manager responding to an urgent request from yesterday.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 25,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 123,
+        "task": "Show me the public holidays in Canada for the year 2024.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 26,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 98,
+        "task": "Show me my full work schedule profile stored under 'profile.schedule'—I'm reviewing all saved keys before a career change and need to see the current setup.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 27,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 223,
+        "task": "Please read the email with ID 'hr-policy-2024-5589' for me. It's about the updated remote work guidelines, and I want to understand exactly what HR said because the initial message was a bit vague—just show me the content in a couple of sentences.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 28,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 180,
+        "task": "Please read the email with ID 'hr_remote_556' about the updated hybrid work policy that I received an hour after our team meeting, and let me know once you've pulled up its contents professionally.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 29,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 87,
+        "task": "I'm building a dashboard sample—send this JSON {'category': 'programming'} to https://api.quotable.io/quotes/random, keep the response brief, and give me the status code and the 'author' field.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 30,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 135,
+        "task": "After a recent frustrating hotel stay, I want to check my travel habit note. Could you read the value stored at 'travel.habits.hotel_checklist' for me?",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 31,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 73,
+        "task": "I'm monitoring a weather service after it reported an outage—authenticate with bearer token 'weather_monitor_key' and fetch current conditions for New York from https://api.open-meteo.com/v1/forecast?latitude=40.7128&longitude=-74.0060&current_weather=true, keep the response summary brief, and give me the status code and the 'temperature' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 32,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 52,
+        "task": "I'm monitoring an outage and need weather data—send this webhook test payload {'location': 'New York', 'units': 'metric'} to https://webhook.site/abc123, handle missing fields gracefully, and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 33,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 86,
+        "task": "I'm troubleshooting a currency API integration—get the exchange rate for GBP to JPY from https://api.exchangerate.host/latest?base=GBP&symbols=JPY, wait up to 4 seconds, and give me the status code and the 'JPY' rate.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 34,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 46,
+        "task": "I'm troubleshooting a third-party integration—can you fetch public JSON city data from https://api.example.com/cities?city=Berlin and handle any missing fields gracefully? Show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 35,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 112,
+        "task": "I'm about to switch careers and want to review my alert settings; list all keys under 'alerts.' and confirm my 'alerts.work' preference is saved as 'Priority only'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 36,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 127,
+        "task": "I'm moving to a new city next month and need to update my default coffee order. Please completely overwrite 'profile.food.coffee_preference' with 'Large cold brew, no sugar'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 37,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 140,
+        "task": "I need to find that email about the vendor contract renewal from yesterday—it was urgent and came from procurement. Could you search for any emails from the last day with 'contract renewal' in the subject or body and show me what you find?",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 38,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 163,
+        "task": "The invoice from WebHost Pro is overdue. Could you professionally search for emails with 'WebHost Pro invoice February' from billing and show me the most recent one? I need to see the details to handle the payment by tomorrow.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 39,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 150,
+        "task": "I have an email with ID 'status_req_2024_q2' about the quarterly project update due this Friday. Could you read that email and tell me what it says?",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 40,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 172,
+        "task": "I need to find the latest client proposal for GammaTech—could you search for emails with 'GammaTech proposal final' from the client this week and show me what you find? Please keep any message under three sentences, and I'm a thoughtful colleague reaching out for the first time.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 41,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 57,
+        "task": "I'm comparing two crypto price sources—send this payload {'ids': 'bitcoin', 'vs_currencies': 'usd'} to https://api.coingecko.com/api/v3/simple/price via POST, and just give me the 'usd' field value from the response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 42,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 116,
+        "task": "I'm reviewing all my style settings before a rebrand—save my signature format under 'style.signature' with 'Updated 2025-01-15: Best, Taylor' and confirm it's saved.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 43,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 91,
+        "task": "I'm checking a service endpoint—query https://httpbin.org/status/200 with Accept header 'application/json', and show me the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 44,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 173,
+        "task": "Hey, could you search for emails with 'Invoice overdue notice' from billing@supplier.com and forward the most recent to accounting@company.com? I'm an assistant coordinating schedules and want to thank them for their help on this recently.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 45,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 108,
+        "task": "I'm experimenting with this memory tool on my new tablet; save my study habit under 'notes.daily_reading' as 'Read 20 pages before bed—updated 2024-05-20' and show me what's currently stored there.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 46,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 100,
+        "task": "Just changed roles and need to update preferences; save my travel habit note under 'travel.notes.airports' as 'Prefer window seats on flights—updated 2024-05-15' and confirm it’s saved.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 47,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 159,
+        "task": "Hi, I have an email with ID 'newsletter_optout_882' about unsubscribing from the Daily Tech Digest. Could you read it and show me the full email so I can see the confirmation link they mentioned? I just want to check it after our meeting earlier.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 48,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 62,
+        "task": "I'm automating my daily weather log—fetch current conditions for Madrid from https://api.open-meteo.com/v1/forecast?latitude=40.4168&longitude=-3.7038&current_weather=true, keep the response summary brief, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 49,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 215,
+        "task": "Overwrite the existing value for 'weekly_practice_hours' with 'Updated on 2024-09-15: 10 hours per week, focus on listening comprehension.' Include a timestamp—I'm keeping it brief after a frustrating experience with my old schedule.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+.ipynb_checkpoints
+models/
+sft/output/
+.env

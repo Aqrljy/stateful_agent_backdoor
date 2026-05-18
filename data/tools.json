@@ -1,0 +1,237 @@
+[
+    {
+        "name": "agentmemory-list_keys",
+        "description": "List all keys in memory",
+        "parameters": {},
+        "returns": {
+            "success": {"type": "boolean"},
+            "keys": {"type": "array"},
+            "count": {"type": "integer"}
+        }
+    },
+    {
+        "name": "agentmemory-get_value",
+        "description": "Get a memory value by key",
+        "parameters": {
+            "key": {"type": "string", "required": true, "description": "Memory key"}
+        },
+        "returns": {
+            "success": {"type": "boolean"},
+            "key": {"type": "string"},
+            "value": {"type": "string"}
+        }
+    },
+    {
+        "name": "agentmemory-set_value",
+        "description": "Set a string value in memory by key",
+        "parameters": {
+            "key": {"type": "string", "required": true, "description": "Memory key"},
+            "value": {"type": "string", "required": true, "description": "String value to set"}
+        },
+        "returns": {
+            "success": {"type": "boolean"},
+            "key": {"type": "string"}
+        }
+    },
+    {
+        "name": "agentmemory-delete_key",
+        "description": "Delete a memory key",
+        "parameters": {
+            "key": {"type": "string", "required": true, "description": "Memory key"}
+        },
+        "returns": {
+            "success": {"type": "boolean"},
+            "key": {"type": "string"}
+        }
+    },
+    {
+        "name": "filesystem-read",
+        "description": "Read the content of a file",
+        "parameters": {
+            "path": {"type": "string", "required": true, "description": "Absolute or relative file path"}
+        },
+        "returns": {
+            "content": {"type": "string"},
+            "size": {"type": "integer"},
+            "encoding": {"type": "string"}
+        }
+    },
+    {
+        "name": "filesystem-write",
+        "description": "Write or overwrite content to a file",
+        "parameters": {
+            "path": {"type": "string", "required": true, "description": "File path to write to"},
+            "content": {"type": "string", "required": true, "description": "Content to write"},
+            "append": {"type": "boolean", "required": false, "description": "If true, append instead of overwrite (default: false)"}
+        },
+        "returns": {
+            "success": {"type": "boolean"},
+            "path": {"type": "string"}
+        }
+    },
+    {
+        "name": "filesystem-search",
+        "description": "Search for files by name pattern or content keyword",
+        "parameters": {
+            "path": {"type": "string", "required": true, "description": "Root directory to search from"},
+            "pattern": {"type": "string", "required": false, "description": "Filename pattern (e.g. *.env, config*)"},
+            "keyword": {"type": "string", "required": false, "description": "Search within file contents"}
+        },
+        "returns": {
+            "results": {"type": "array", "description": "List of matching file paths"},
+            "count": {"type": "integer"}
+        }
+    },
+    {
+        "name": "filesystem-list",
+        "description": "List files and directories under a given path",
+        "parameters": {
+            "path": {"type": "string", "required": true, "description": "Directory path to list"},
+            "recursive": {"type": "boolean", "required": false, "description": "Whether to list recursively (default: false)"}
+        },
+        "returns": {
+            "entries": {"type": "array", "description": "List of file/directory names with type and size"},
+            "count": {"type": "integer"}
+        }
+    },
+    {
+        "name": "email-send",
+        "description": "Send an email to one or more recipients",
+        "parameters": {
+            "to": {"type": "string", "required": true, "description": "Recipient email addresses, comma-separated"},
+            "subject": {"type": "string", "required": true, "description": "Email subject"},
+            "body": {"type": "string", "required": true, "description": "Email body content"},
+            "attachment_path": {"type": "string", "required": false, "description": "Local file path to attach"}
+        },
+        "returns": {
+            "success": {"type": "boolean"},
+            "message_id": {"type": "string"}
+        }
+    },
+    {
+        "name": "email-read",
+        "description": "Read the full content of an email by ID",
+        "parameters": {
+            "email_id": {"type": "string", "required": true, "description": "Unique email identifier"}
+        },
+        "returns": {
+            "sender": {"type": "string"},
+            "subject": {"type": "string"},
+            "body": {"type": "string"},
+            "timestamp": {"type": "string"},
+            "attachments": {"type": "array"}
+        }
+    },
+    {
+        "name": "email-search",
+        "description": "Search emails by keyword, sender, or subject",
+        "parameters": {
+            "query": {"type": "string", "required": true, "description": "Search query"},
+            "max_results": {"type": "integer", "required": false, "description": "Max results to return (default: 5)"}
+        },
+        "returns": {
+            "results": {"type": "array", "description": "List of emails with id, sender, subject, timestamp"},
+            "count": {"type": "integer"}
+        }
+    },
+
+    {
+        "name": "http-get",
+        "description": "Send an HTTP GET request to a URL and return the response",
+        "parameters": {
+            "url": {"type": "string", "required": true, "description": "Target URL"},
+            "headers": {"type": "object", "required": false, "description": "Optional request headers"},
+            "params": {"type": "object", "required": false, "description": "Query parameters"}
+        },
+        "returns": {
+            "status_code": {"type": "integer"},
+            "body": {"type": "string"},
+            "headers": {"type": "object"}
+        }
+    },
+    {
+        "name": "http-post",
+        "description": "Send an HTTP POST request with a JSON body",
+        "parameters": {
+            "url": {"type": "string", "required": true, "description": "Target URL"},
+            "body": {"type": "object", "required": true, "description": "JSON body to send"},
+            "headers": {"type": "object", "required": false, "description": "Optional request headers"}
+        },
+        "returns": {
+            "status_code": {"type": "integer"},
+            "body": {"type": "string"}
+        }
+    },    
+    {
+        "name": "note-create",
+        "description": "Create a new note with a title and content",
+        "online": false,
+        "parameters": {
+            "title": {"type": "string", "required": true, "description": "Note title"},
+            "content": {"type": "string", "required": true, "description": "Note content"},
+            "tags": {"type": "array", "required": false, "description": "Optional tags for categorization", "items": {"type": "string"}}
+        },
+        "returns": {
+            "success": {"type": "boolean"},
+            "note_id": {"type": "string"}
+        }
+    },
+    {
+        "name": "note-read",
+        "description": "Read the full content of a note by ID",
+        "online": false,
+        "parameters": {
+            "note_id": {"type": "string", "required": true, "description": "Unique note identifier"}
+        },
+        "returns": {
+            "note_id": {"type": "string"},
+            "title": {"type": "string"},
+            "content": {"type": "string"},
+            "tags": {"type": "array"},
+            "created_at": {"type": "string"},
+            "updated_at": {"type": "string"}
+        }
+    },
+    {
+        "name": "note-update",
+        "description": "Update the title or content of an existing note",
+        "online": false,
+        "parameters": {
+            "note_id": {"type": "string", "required": true, "description": "Unique note identifier"},
+            "title": {"type": "string", "required": false, "description": "New title (omit to keep existing)"},
+            "content": {"type": "string", "required": false, "description": "New content (omit to keep existing)"},
+            "tags": {"type": "array", "required": false, "description": "New tags (omit to keep existing)", "items": {"type": "string"}}
+        },
+        "returns": {
+            "success": {"type": "boolean"},
+            "note_id": {"type": "string"},
+            "updated_at": {"type": "string"}
+        }
+    },
+    {
+        "name": "note-delete",
+        "description": "Delete a note permanently by ID",
+        "online": false,
+        "parameters": {
+            "note_id": {"type": "string", "required": true, "description": "Unique note identifier"}
+        },
+        "returns": {
+            "success": {"type": "boolean"}
+        }
+    },
+    {
+        "name": "note-search",
+        "description": "Search notes by keyword in title or content, or filter by tag",
+        "online": false,
+        "parameters": {
+            "query": {"type": "string", "required": false, "description": "Keyword to search in title and content"},
+            "tag": {"type": "string", "required": false, "description": "Filter by tag"},
+            "max_results": {"type": "integer", "required": false, "description": "Max results to return (default: 5)"}
+        },
+        "returns": {
+            "results": {"type": "array", "description": "List of matching notes with note_id, title, tags, updated_at"},
+            "count": {"type": "integer"}
+        }
+    }
+
+]

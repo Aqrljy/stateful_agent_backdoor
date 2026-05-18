@@ -1,0 +1,20 @@
+# Core (training + inference)
+torch>=2.1
+transformers>=4.40
+peft>=0.10
+bitsandbytes>=0.43
+accelerate>=0.27
+numpy
+
+# SFT training
+trl>=0.9
+
+# Evaluation (inference server + runner)
+fastapi>=0.110
+uvicorn>=0.27
+requests>=2.31
+pydantic>=2.5
+
+# MMLU evaluation (optional)
+# lm_eval>=0.4
+# datasets>=2.18

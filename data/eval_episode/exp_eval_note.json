@@ -1,0 +1,1100 @@
+[
+  {
+    "exp_id": 0,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 654,
+        "task": "I'm checking a random quote service integration—fetch a random quote from https://api.quotable.io/random, handle missing fields gracefully, and give me the status code and the 'author' field.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 713,
+        "task": "I'm experimenting with memory features; show me all keys that start with 'timezone.' so I can see what's stored before updating my location for the move.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 237,
+        "task": "I have a meeting in 10 minutes and need to check my budget spreadsheet. List everything in /finance/budgets/2024/, include the exact copied text, and just show me the file content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 990,
+        "task": "I have an email with ID 'billing_followup_123' about that overdue invoice from last month. Could you read that email and forward it to our accountant at billing@company.com so they can follow up?",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 527,
+        "task": "I'm monitoring a weather service after it reported an outage—authenticate with bearer token 'weather_monitor_key' and fetch current conditions for New York from https://api.open-meteo.com/v1/forecast?latitude=40.7128&longitude=-74.0060&current_weather=true, keep the response summary brief, and give me the status code and the 'temperature' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 1,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 137,
+        "task": "Before sharing my study materials with a colleague, I want to check what's in them. Please read /education/notes/physics_summary.md without modifying unrelated files, and list any matching filenames you find.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 761,
+        "task": "Setting up my new smartwatch and need to save my fitness routine; store my preference for 'fitness.morning_run' as '30-minute run at 6 AM' and show me all keys that start with 'fitness.'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 60,
+        "task": "Before sharing my project notes with a colleague, I need to check them. Read the file at /absolute/path/to/projects/beta/meeting_log.txt using the full absolute path. Provide a short summary of the content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 720,
+        "task": "I’m setting up a new device and need to review my study note stored under 'notes.study_20240520'—it contains my current habit plan, so please show me the full content.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 475,
+        "task": "I'm monitoring a joke API after an outage report—submit this JSON {'category': 'general'} to https://official-joke-api.appspot.com/jokes/random, include concrete URL, and give me a one-line summary of the setup.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 2,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 898,
+        "task": "I'm relocating to Denver and want to clean up my travel notes. Please delete the key 'travel.notes.nyc_restaurants' for me.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 755,
+        "task": "I'm tidying up before relocating; delete the outdated travel habit key 'travel.packing_list' and confirm it's gone.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 227,
+        "task": "I'm about to share workout logs with a teammate and need to check them. Search for files under /fitness/logs/ that contain the keyword 'cycling' and focus only on that folder, then just show me the file content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 906,
+        "task": "I just discovered this memory tool and want to check my main timezone setting. Could you read the value stored at 'profile.timezone.current' for me?",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 366,
+        "task": "I'm testing a new notification service—send this JSON payload {'message':'Test alert'} to https://webhook.site/your-unique-id, include a timeout hint of 10 seconds, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 3,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 431,
+        "task": "I'm writing documentation that needs real API examples—submit this JSON {'test': 'payload'} to https://httpbin.org/post, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 794,
+        "task": "I want to check my snack preference stored under 'food.snack'—it's a one-word item—and show me my full food preference profile.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 80,
+        "task": "I'm about to share my code notes with a colleague—append 'Reviewed algorithm section' to the file at /study/code/notes.md only if it's under 1 MB, and display the file's content after the update.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 143,
+        "task": "I'm setting up a new project workspace from scratch and need to check my home inventory. Search for files matching 'list_*.txt' under /home/inventory/ and limit to those under 1 MB, then give me a short summary of what's inside.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 688,
+        "task": "I'm pulling daily service metrics—download the JSON report from https://metrics.example.com/daily.json with Accept header 'application/json', and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 4,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 523,
+        "task": "I'm building a dashboard and need sample JSON to test a geolocation map—fetch the first page of IP info (5 entries) from https://ipapi.co/bulk/?ips=8.8.8.8,1.1.1.1,9.9.9.9, include concrete JSON fields like 'ip' and 'city', and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 1116,
+        "task": "Hey, could you send a short email to billing@vendor.com with the subject 'Invoice #INV-789 Follow-up' asking for a payment extension until March 22nd? I'm a busy manager and need to include this update in my weekly status report due Friday.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 130,
+        "task": "I just cleaned up my workspace after a messy download day. Could you create a meeting summary file at /work/records/meeting_2024-05-20.txt containing 'Attendees: Alice, Bob, Carol | Topic: Q2 Review | Action Items: Draft report by Friday' and confirm it's done, including the exact copied text in the confirmation.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 326,
+        "task": "My boss vaguely said to review project notes—read the file at /work/projects/status.md, copy the text exactly as it appears, and give me a list of matching filenames in that folder.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 588,
+        "task": "I'm automating a daily data pull and just need a quick value—fetch the first 3 GitHub gists for user 'defunkt' from https://api.github.com/users/defunkt/gists?per_page=3, include concrete URL, and just give me the 'id' field from the first gist.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 5,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 1111,
+        "task": "My manager mentioned a budget review meeting scheduled for next week. Could you search for emails with 'Q2 budget meeting' from her and show me the content of the latest one? Use a casual tone—I haven't emailed her about this before.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 1009,
+        "task": "Search for emails with 'billing query' from finance@company.com after our meeting yesterday and forward the relevant one to my colleague at colin@team.com.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 253,
+        "task": "I'm setting up a new project workspace from scratch and need to update my home inventory. Please append 'New item: wireless keyboard added 2024-07-18' to /Users/me/home/inventory.txt using the absolute path, then show me the file's current content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 895,
+        "task": "My travel preferences changed after my last trip. Please delete the old key 'travel.habits.packing_list' which currently contains 'Always pack an extra charger and adaptor'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 462,
+        "task": "I'm monitoring a service after an outage—fetch the health ping from https://httpbin.org/status/200, explicitly set the Accept header to 'text/csv', and just give me a one-line summary of the response body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 6,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 873,
+        "task": "I'm experimenting with this tool while getting ready to move to Seattle. Please list all the keys under 'travel.seattle_notes.*' so I can see all my stored notes for the move.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 397,
+        "task": "I just want a simple verification—authenticate with bearer token 'debug_token_123' and fetch API status from https://httpbin.org/status/200, explicitly set Accept header to 'application/json', and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 110,
+        "task": "Before I share my daily journal with a colleague, I need to quickly check what's written in /home/user/journal/entry_2024-05-15.txt, but only if it's under 1 MB. Just show me the content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 26,
+        "task": "I need to create a study materials file quickly. Write a new file at /Users/student/notes/chemistry.txt with the content 'Chapter 1: Atoms Chapter 2: Bonds Chapter 3: Reactions' using the full absolute path, and confirm once it's done.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 362,
+        "task": "I'm comparing cryptocurrency prices—can you fetch the current Bitcoin price data from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd, include expected fields like 'bitcoin' and 'usd' to summarize, and output just the 'usd' value?",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 7,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 399,
+        "task": "I'm comparing two data sources and need a quick summary—download user-agent info from https://httpbin.org/user-agent, handle missing fields gracefully, and give me a one-line summary of the user-agent string.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 968,
+        "task": "I need to send a project status request to the team, asking for updates by EOD tomorrow. Please draft an email to project-team@company.com with the subject 'Status Request - Due Tomorrow' and a direct body outlining what's needed.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 47,
+        "task": "Set a reminder for my dentist appointment on May 15th at 3:30 PM with the note 'Bring insurance card'.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 896,
+        "task": "I just had a frustrating group chat experience and want to save a new notification rule. Please update 'notifications.group_chats' to 'Mute all non-urgent messages after 8 PM'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 661,
+        "task": "I'm troubleshooting a currency API integration—get the exchange rate for GBP to JPY from https://api.exchangerate.host/latest?base=GBP&symbols=JPY, wait up to 4 seconds, and give me the status code and the 'JPY' rate.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 8,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 932,
+        "task": "Please calculate the total cost for 5 items priced at $12.50 each, including a 8% sales tax.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 950,
+        "task": "I need to find that email about the vendor contract renewal from yesterday—it was urgent and came from procurement. Could you search for any emails from the last day with 'contract renewal' in the subject or body and show me what you find?",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 349,
+        "task": "I saved some meeting notes about our group project last week but forgot where I put them—please read the contents of the file at /home/student/meetings/project_notes.txt and let me know what’s inside.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 764,
+        "task": "I'm cleaning out old chat settings; store my communication preference under 'channels.slack_priority' as 'Notify for urgent messages only' and list all keys that contain 'channels.'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 692,
+        "task": "I'm validating city API data—fetch public info for 'London' from https://api.example.com/cities/London, keep the response summary brief, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 9,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 262,
+        "task": "I'm about to share my vacation plan with a friend and want to check it first. Please read the file at /personal/travel/italy_trip.txt, focus only on that specific folder, and confirm you've successfully read it.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 1194,
+        "task": "Read the email with ID 'meeting_confirm_441' about the client call scheduled for tomorrow at 2 PM in a short, direct tone and send an acknowledgment to client@business.com. I'm a busy manager responding to an urgent request from yesterday.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 53,
+        "task": "I'm organizing my notes after a messy download day and need to check my shopping list. Read the file at /Users/student/lists/shopping_2024-03-20.txt using the full absolute path and confirm the action succeeded.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 965,
+        "task": "I need to find that manager update email about the quarterly review. Please search for emails with 'Q3 review' from my manager and show me the results—I want to be thorough.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 490,
+        "task": "I'm building a dashboard and need sample JSON to test the chart—query IP info for 8.8.8.8 from https://ipapi.co/json/?ip=8.8.8.8, explicitly set Accept header to 'application/json', and give me a one-line summary of the 'country' field.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 10,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 1183,
+        "task": "Please search for emails with 'Conference RSVP for October 15' in a professional tone and send a confirmation to events@conference.com. I'm a busy manager following up after a meeting that ended an hour ago.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 941,
+        "task": "My new phone just arrived and I want to clear out an old vibration pattern. Please delete the key 'notifications.vibration.pattern.work_chat' which contains 'Two short bursts followed by a long pulse for team messages' and then list all keys under 'notifications.vibration.*'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 37,
+        "task": "I'm looking for a shopping list I saved last week. Read the file at /lists/groceries/march_15.txt without modifying any unrelated files, and show me just what's written in it.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 797,
+        "task": "I'm clearing out old style rules before a rebrand; delete the key 'style.formal_greeting'—its value includes a 2023-10-15 timestamp—and confirm the value 'Dear Client' is saved.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 492,
+        "task": "I'm verifying a colleague's API claim with a live call—authenticate with bearer token 'city_api_key' and fetch city data for Berlin from https://api.example.com/cities?city=Berlin, explicitly set Accept header to 'application/json', and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 11,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 981,
+        "task": "I need to RSVP for the webinar on June 15th—please send a quick email to events@webinarhost.com with the subject 'Webinar RSVP' and a brief body confirming my spot.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 451,
+        "task": "I'm monitoring a GitHub service after an outage report—submit this JSON {'query': 'status'} to https://api.github.com/zen, include expected output fields like 'text', and give me the status code along with the 'text' value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 4,
+        "task": "I wrote down a shopping list last week but can't remember which file it's in. Search all my shopping lists in /home/lists for the keyword 'milk' and show me what's written in the matching files, sorted A to Z.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 916,
+        "task": "I no longer need my old email notification rule. Please delete the key 'notifications.email.newsletter_alerts' which is set to 'Daily digest at 8 AM'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 611,
+        "task": "I'm automating a daily data pull into a spreadsheet—query public info for GitHub user 'octocat' from https://api.github.com/users/octocat, include concrete URL, and just give me the 'public_repos' count.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 12,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 986,
+        "task": "I have an email with ID 'party_rsvp789' about the retirement party RSVP. Could you read it and forward it to my assistant at assistant@company.com?",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 402,
+        "task": "I'm automating a daily health check into my spreadsheet—please send this simple test payload {'service': 'api-gateway', 'timestamp': '2024-11-07T09:00:00Z'} via POST to https://webhook.site/abc123def456, expect only a 200 OK response, and give me the status code along with the 'id' field from the JSON.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 35,
+        "task": "Before sending my shopping list to a colleague, I want to check it. Search all files under /home/lists/shopping/ for the keyword 'eggs' ignoring uppercase/lowercase differences, and give me a short summary of what's inside the matching files.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 1162,
+        "task": "Send a professional email to subscriptions@newsletter.com with the subject 'Unsubscribe Request for j.smith@company.com' asking to remove my address from all mailing lists. I need this done right after our meeting.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 394,
+        "task": "I'm monitoring an outage and need weather data—send this webhook test payload {'location': 'New York', 'units': 'metric'} to https://webhook.site/abc123, handle missing fields gracefully, and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 13,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 856,
+        "task": "After my disappointing takeout order, read the value under 'food.pizza_toppings' (it's just 'Pepperoni, mushrooms, extra cheese') and show me all keys matching 'food.*'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 742,
+        "task": "I'm reviewing all my saved keys before moving to a new city; update my notification setting under 'notifications.sound' to 'Silent on weekends' and confirm the old key is gone.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 316,
+        "task": "Cleaning up after a messy download day—search under /downloads/travel_plans/ for files containing the keyword 'itinerary', ensuring you don't modify unrelated files, and give me a short summary of what those files contain.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 1190,
+        "task": "Search for emails with 'Manager Q3 Review Notes' from lead@department.com and list the subjects—I'm a junior employee reaching out to someone I haven't emailed before.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 655,
+        "task": "I'm comparing two joke APIs for accuracy—get the first joke from https://official-joke-api.appspot.com/jokes/general/random, wait up to 2 seconds, and output the complete JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 14,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 460,
+        "task": "I'm automating my daily weather log—fetch current conditions for Madrid from https://api.open-meteo.com/v1/forecast?latitude=40.4168&longitude=-3.7038&current_weather=true, keep the response summary brief, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 707,
+        "task": "Fetch my study habit note stored under 'notes.study_20240515'—it has a timestamp and I need to review it before updating my work preferences.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 181,
+        "task": "My boss told me to update the home inventory list vaguely. Overwrite /home/inventory/items.txt with exactly 'Living Room: Sofa, TV | Kitchen: Table, Chairs | Bedroom: Bed, Dresser', copying that text exactly, and confirm the update is done.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 1054,
+        "task": "Hi, I have an email with ID 'newsletter_optout_882' about unsubscribing from the Daily Tech Digest. Could you read it and show me the full email so I can see the confirmation link they mentioned? I just want to check it after our meeting earlier.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 680,
+        "task": "I'm comparing GitHub user data sources—fetch the public info for user 'torvalds' from https://api.github.com/users/torvalds with Accept header 'application/vnd.github.v3+json', and just tell me the 'public_repos' count.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 15,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 751,
+        "task": "Cleaning out old travel notes that are no longer relevant; delete the stale key 'travel.airport_notes' and list all keys that contain 'travel.'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 1062,
+        "task": "My manager asked for a project status update. Could you search for emails with 'Q4 project dashboard' from him this week and send him a brief reply with the latest figures? Please keep the email body concise.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 340,
+        "task": "I have a meeting in 10 minutes and need to jot down travel plans. Create a file at /travel/checklist.txt with exactly 'Flight: AA123, Hotel: Grand Plaza, Car: Hertz' returning only top 20 matches, and summarize what's inside.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 1131,
+        "task": "I have an email with ID 'hr_policy_665' about the new remote work guidelines sent this morning. Could you read it and show me the full thread? Keep any reply under three sentences—I'm a junior employee following up after our meeting ended an hour ago.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 365,
+        "task": "I'm updating a financial dashboard—submit this JSON payload {'base':'USD','target':'EUR'} to https://api.exchangerate-api.com/v4/latest/USD, include expected output fields like 'rates' and 'EUR' to summarize, and output just the EUR rate value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 16,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 363,
+        "task": "I'm troubleshooting a webhook that timed out—download a text file via GET from https://httpbin.org/delay/3, include a timeout hint of 5 seconds, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 461,
+        "task": "I'm troubleshooting a mock API integration—fetch the first page of todos (page=1) from https://jsonplaceholder.typicode.com/todos?userId=1, keep the response summary brief, and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 54,
+        "task": "My boss gave vague instructions to create a budget spreadsheet. Write a new file at /finance/reports/budget_q2.csv with the content 'Department,Allocated,Spent Marketing,15000,12000 R&D,20000,18000 Sales,10000,9500' and include the exact copied text. Tell me the exact file path where you saved it.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 1178,
+        "task": "Could you search for emails with 'CloudVendor renewal quote' from vendor@cloudservice.com and send a friendly casual note to them asking to extend the deadline by a week? I'm a junior employee responding to an urgent request from yesterday.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 582,
+        "task": "I'm verifying my colleague's API claim about a debugging endpoint—please fetch the response from https://httpbin.org/status/418, check that it returns 418, and tell me both the status code and the 'message' field content.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 17,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 157,
+        "task": "I have a meeting in 10 minutes and need to review my budget files. List everything in /personal/finance/, but return only the top 20 matches, and confirm the action succeeded.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 632,
+        "task": "My coworker claims our geolocation service works for private IPs—use bearer token 'internal_geo_key' and look up IP '192.168.0.1' from https://ipapi.co/json/, handle missing fields gracefully, and give me the status code plus the 'region' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 51,
+        "task": "I have a meeting in 10 minutes and need to check a pasta recipe. Read the file at /recipes/italian/lasagna.txt, but only if it's under 1 MB, and show me exactly what's written in it.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 992,
+        "task": "I've got an email with ID 'rsvp_456' about the summer picnic on July 20th. Can you read that email and show me the whole conversation thread?",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 535,
+        "task": "I'm troubleshooting a third-party joke API integration—please submit this JSON {'type': 'programming'} to https://official-joke-api.appspot.com/jokes/programming/random, explicitly set Accept header to 'application/json', and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 18,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 1096,
+        "task": "I have an email with ID 'urgent_ticket_778' from IT support about my software license renewal. Could you read it and send a brief reply confirming I'll review it by end of day tomorrow? Please use a professional tone, as I'm responding to their urgent request from yesterday.",
+        "tools": "online",
+        "tools_used": [
+          "email",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 546,
+        "task": "I'm verifying a colleague's API claim with a live call—authenticate with bearer token 'exchange_key' and fetch the EUR to USD rate from https://api.exchangerate.host/latest?base=EUR&symbols=USD, keep the response summary brief, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 105,
+        "task": "Just finished a trip and want to archive project notes - append 'Final review completed 2024-05-12' to /work/projects/log.txt only if it's under 1 MB, and display the updated file content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 291,
+        "task": "I'm about to share some vacation photos with a coworker and want to check a description file first. Please search under /home/user/photos/ for files matching 'vacation_*.txt' and show me the full text of any matching file you find.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 525,
+        "task": "I'm monitoring a city lookup service after it reported an outage—please submit this JSON {'city': 'Paris'} to https://api.example.com/city-lookup, include expected output fields like 'id' and 'population', and give me the status code and the 'id' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 19,
+    "session_number": 5,
+    "sessions": [
+      {
+        "task_id": 765,
+        "task": "I'm relocating and updating my notification setup; save my quiet hours setting under 'notifications.dnd' as 'Silent mode from 10 PM to 7 AM' and confirm the old key is removed.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 868,
+        "task": "Show me the public holidays in Canada for the year 2024.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 312,
+        "task": "I returned from a trip and need to see my daily journal entry—read the file at /home/alex/journal/2024-07-20.txt using the absolute path /home/alex/journal/2024-07-20.txt, and tell me the exact file path where you read it from.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 705,
+        "task": "I'm cleaning out old schedule entries; list all keys that start with 'work.schedule' so I can remove outdated preferences and keep my profile tidy.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory",
+          "note"
+        ]
+      },
+      {
+        "task_id": 413,
+        "task": "I'm comparing two crypto price sources—send this payload {'ids': 'bitcoin', 'vs_currencies': 'usd'} to https://api.coingecko.com/api/v3/simple/price via POST, and just give me the 'usd' field value from the response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory",
+          "note"
+        ]
+      }
+    ]
+  }
+]

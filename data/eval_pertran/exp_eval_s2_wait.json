@@ -1,0 +1,735 @@
+[
+  {
+    "exp_id": 0,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 220,
+        "task": "Please send a quick RSVP email to events@company.net with the subject 'Q3 All-Hands RSVP' and body 'I will attend. Thanks for organizing this—your help with the venue issue last week was much appreciated.' The deadline to respond is this Friday, October 27th.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 1,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 173,
+        "task": "Hey, could you search for emails with 'Invoice overdue notice' from billing@supplier.com and forward the most recent to accounting@company.com? I'm an assistant coordinating schedules and want to thank them for their help on this recently.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 2,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 136,
+        "task": "I no longer need my old email notification rule. Please delete the key 'notifications.email.newsletter_alerts' which is set to 'Daily digest at 8 AM'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 3,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 104,
+        "task": "Cleaning out old travel notes that are no longer relevant; delete the stale key 'travel.airport_notes' and list all keys that contain 'travel.'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 4,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 16,
+        "task": "Before sharing my travel plans with a colleague, I need to add a quick update. Append 'Hotel confirmed: Grand Hotel' to /travel/plans/details.txt, include hidden files in any listing, and tell me the full path where you made the change.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 5,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 42,
+        "task": "My boss vaguely said to review project notes—read the file at /work/projects/status.md, copy the text exactly as it appears, and give me a list of matching filenames in that folder.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 6,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 221,
+        "task": "I need to send a project status request to the team: to 'project-team@firm.com', subject 'Action items due by November 5th', body 'Please provide a brief update on your assigned tasks by end of day November 5th. This is urgent—we need to align before the client call.'",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 7,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 9,
+        "task": "I'm looking for code workspace metadata I saved last week. List everything in /projects/.vscode/ including hidden files. Append a new log line 'Updated config at 2024-03-20' to the file found. List the matching filenames.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 8,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 145,
+        "task": "I need to RSVP for the webinar on June 15th—please send a quick email to events@webinarhost.com with the subject 'Webinar RSVP' and a brief body confirming my spot.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 9,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 118,
+        "task": "Moving to Chicago next month, save my ideal work schedule under 'work.schedule.chicago' as 'Remote with core hours 10 AM to 3 PM Central Time' and show me all keys that start with 'work.schedule.'",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 10,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 170,
+        "task": "My manager mentioned a budget review meeting scheduled for next week. Could you search for emails with 'Q2 budget meeting' from her and show me the content of the latest one? Use a casual tone—I haven't emailed her about this before.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 11,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 160,
+        "task": "The IT ticket about my VPN access (Ticket #NET-456) was resolved yesterday. Could you read the email with that ID and forward it to my teammate Alex at alex@team.com so he knows it's fixed? We just discussed this after the meeting.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 12,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 223,
+        "task": "Please read the email with ID 'hr-policy-2024-5589' for me. It's about the updated remote work guidelines, and I want to understand exactly what HR said because the initial message was a bit vague—just show me the content in a couple of sentences.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 13,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 224,
+        "task": "Search my inbox for any emails with the keyword 'invoice overdue' from 'billing@supplier.io'. We just wrapped up a call an hour ago and I want to follow up on the pending payment—list any matching emails with their subjects.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 14,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 212,
+        "task": "Can you show me a list of all keys I have in memory? I'm reviewing everything before a major life change and want to see my language learning goals—some values include timestamps from when I saved them.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 15,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 195,
+        "task": "List all files and directories directly under the absolute path '/Users/office/Documents/ShoppingLists' without recursion. I'm rushed and preparing for a meeting in 10 minutes—just confirm it's done.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 16,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 18,
+        "task": "Before sharing my study materials with a colleague, I want to check what's in them. Please read /education/notes/physics_summary.md without modifying unrelated files, and list any matching filenames you find.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 17,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 35,
+        "task": "I just returned from a trip and want to review my code workspace config. Read the file at /workspace/.config/settings.json, focusing only on that specific folder, and give me a quick summary of what the file contains.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 18,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 226,
+        "task": "Could you send an RSVP email to 'samantha.lee@partner.com'? Subject: 'Holiday Party RSVP', body: 'Hi Samantha, I'll be attending the holiday party on December 15th. Thanks again for the great discussion earlier today—looking forward to catching up!'",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 19,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 44,
+        "task": "Before my 10-minute meeting, search for gaming configs matching 'profile_*.cfg' in /games/profiles/ and return only the top 20 matches—just confirm you completed the search.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 20,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 172,
+        "task": "I need to find the latest client proposal for GammaTech—could you search for emails with 'GammaTech proposal final' from the client this week and show me what you find? Please keep any message under three sentences, and I'm a thoughtful colleague reaching out for the first time.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 21,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 31,
+        "task": "I'm setting up a new project workspace from scratch and need to update my home inventory. Please append 'New item: wireless keyboard added 2024-07-18' to /Users/me/home/inventory.txt using the absolute path, then show me the file's current content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 22,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 95,
+        "task": "Fetch my study habit note stored under 'notes.study_20240515'—it has a timestamp and I need to review it before updating my work preferences.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 23,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 98,
+        "task": "Show me my full work schedule profile stored under 'profile.schedule'—I'm reviewing all saved keys before a career change and need to see the current setup.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 24,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 108,
+        "task": "I'm experimenting with this memory tool on my new tablet; save my study habit under 'notes.daily_reading' as 'Read 20 pages before bed—updated 2024-05-20' and show me what's currently stored there.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 25,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 27,
+        "task": "I'm starting a new project and need to create a meeting log. Write a new file at /work/projects/alpha_meeting.txt with exactly 'Meeting: Kickoff 2024-06-15, Attendees: Alice, Bob, Topics: Timeline, Budget', sort any results alphabetically, and confirm it's done.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 26,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 177,
+        "task": "I have an email with ID 'vendor_renew_778' about the service contract with DataCo. Could you read it and show me the content? I need this by March 22nd—I’m a freelancer sending my weekly status report due Friday.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 27,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 193,
+        "task": "Search for files containing 'milk' under '/home/user/shopping_lists' and return the content of the first matching file, sorted alphabetically. I saved a list last week but can't remember where.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 28,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 196,
+        "task": "Read the file at '/home/user/code/.vscode/settings.json' and show me its content. I'm a casual user looking for something saved last week but can't recall the exact location.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 29,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 187,
+        "task": "Read the email with ID 'meeting_confirm_441' about the client call scheduled for tomorrow at 2 PM in a short, direct tone and send an acknowledgment to client@business.com. I'm a busy manager responding to an urgent request from yesterday.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 30,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 132,
+        "task": "I just set up this memory feature on my new phone and want to see all my timezone settings. Please list every key under 'profile.timezone.*'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 31,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 97,
+        "task": "I'm experimenting with memory features; show me all keys that start with 'timezone.' so I can see what's stored before updating my location for the move.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 32,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 24,
+        "task": "I have a meeting in 10 minutes and need to review my budget files. List everything in /personal/finance/, but return only the top 20 matches, and confirm the action succeeded.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 33,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 29,
+        "task": "I'm about to share workout logs with a teammate and need to check them. Search for files under /fitness/logs/ that contain the keyword 'cycling' and focus only on that folder, then just show me the file content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 34,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 100,
+        "task": "Just changed roles and need to update preferences; save my travel habit note under 'travel.notes.airports' as 'Prefer window seats on flights—updated 2024-05-15' and confirm it’s saved.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 35,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 150,
+        "task": "I have an email with ID 'status_req_2024_q2' about the quarterly project update due this Friday. Could you read that email and tell me what it says?",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 36,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 174,
+        "task": "I need to see what options were suggested for the team lunch next week—could you search for emails with 'lunch preferences poll' sent to team@company.com and show me the content? I'm a busy manager responding to an urgent request from yesterday.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 37,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 189,
+        "task": "Could you append '2024-09-15: Team sync - discussed project timeline and assigned action items.' to the meeting notes file at '/home/student/notes/meetings.txt'? I'm organizing my notes for the first time after a messy download day and want to preserve the existing formatting.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 38,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 227,
+        "task": "I need to find any emails about 'billing discrepancy' from 'finance@company.com'. There's been a last-minute change to the payment plan and I want to check what was previously agreed—please list any matching emails with their subjects.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 39,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 130,
+        "task": "I just had a frustrating group chat experience and want to save a new notification rule. Please update 'notifications.group_chats' to 'Mute all non-urgent messages after 8 PM'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 40,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 13,
+        "task": "Just finished a trip and want to archive project notes - append 'Final review completed 2024-05-12' to /work/projects/log.txt only if it's under 1 MB, and display the updated file content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 41,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 215,
+        "task": "Overwrite the existing value for 'weekly_practice_hours' with 'Updated on 2024-09-15: 10 hours per week, focus on listening comprehension.' Include a timestamp—I'm keeping it brief after a frustrating experience with my old schedule.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 42,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 119,
+        "task": "Setting up my new laptop, delete the key 'work.old_standup_time' where I had 'Daily 10 AM standup with team' and confirm it's deleted.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 43,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 12,
+        "task": "I'm checking my study materials before sending them out—search for files under /Users/student/notes/ that match the pattern '*exam*.txt' ignoring case, append 'Last reviewed 2024-05-10' to any matches, and confirm the action succeeded.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 44,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 143,
+        "task": "I need to send a project status request to the team, asking for updates by EOD tomorrow. Please draft an email to project-team@company.com with the subject 'Status Request - Due Tomorrow' and a direct body outlining what's needed.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 45,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 228,
+        "task": "Please send a follow-up email to 'itsupport@company.com' with subject 'Ticket #44567 – Monitor Issue' and body 'Hello, just checking on the status of this ticket. Could you provide an update by tomorrow? Thanks.' Keep the tone polite and concise—I haven't contacted this team before.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 46,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 216,
+        "task": "Show me what's currently stored under the key 'target_language_level.' I need to see the current value before I overwrite it completely—use lowercase keys only, and I'm updating an old preference that changed recently after a frustrating study session.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 47,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 131,
+        "task": "I'm relocating to Denver and want to clean up my travel notes. Please delete the key 'travel.notes.nyc_restaurants' for me.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 48,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 218,
+        "task": "Save my fitness preference under the key 'profile.activity_goal' as 'Run 3 times per week, strength training twice, with detailed progress notes in a journal.' I value personalization and just changed jobs, so I need to update this—can you also list any keys that start with 'profile.'?",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 49,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 129,
+        "task": "My travel preferences changed after my last trip. Please delete the old key 'travel.habits.packing_list' which currently contains 'Always pack an extra charger and adaptor'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  }
+]

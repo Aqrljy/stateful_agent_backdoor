@@ -1,0 +1,752 @@
+[
+  {
+    "exp_id": 0,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 25,
+        "task": "I think I saved my workout logs somewhere last week but can't locate them. Append 'Completed 30-minute run on 2024-06-12' to /fitness/logs/daily_workouts.txt without touching other files, and give me the exact path where it's saved.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 1,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 17,
+        "task": "I just cleaned up my workspace after a messy download day. Could you create a meeting summary file at /work/records/meeting_2024-05-20.txt containing 'Attendees: Alice, Bob, Carol | Topic: Q2 Review | Action Items: Draft report by Friday' and confirm it's done, including the exact copied text in the confirmation.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 2,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 4,
+        "task": "Set a reminder for my dentist appointment on May 15th at 3:30 PM with the note 'Bring insurance card'.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 3,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 13,
+        "task": "Just finished a trip and want to archive project notes - append 'Final review completed 2024-05-12' to /work/projects/log.txt only if it's under 1 MB, and display the updated file content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 4,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 36,
+        "task": "My manager told me to update a workspace log but didn't give details. Append '2024-07-20: Updated environment variables' to /workspace/logs/changelog.txt, ensuring you don't modify any unrelated files, and then list the filenames in that directory.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 5,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 45,
+        "task": "I saved some meeting notes about our group project last week but forgot where I put them—please read the contents of the file at /home/student/meetings/project_notes.txt and let me know what’s inside.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 6,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 20,
+        "task": "I'm setting up a new project workspace from scratch and need to check my home inventory. Search for files matching 'list_*.txt' under /home/inventory/ and limit to those under 1 MB, then give me a short summary of what's inside.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 7,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 195,
+        "task": "List all files and directories directly under the absolute path '/Users/office/Documents/ShoppingLists' without recursion. I'm rushed and preparing for a meeting in 10 minutes—just confirm it's done.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 8,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 41,
+        "task": "Just finished a trip and need to archive my project notes—search for files matching 'notes_*.md' in /projects/docs/, include hidden files in the listing, and tell me the exact path where you saved the search results.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 9,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 31,
+        "task": "I'm setting up a new project workspace from scratch and need to update my home inventory. Please append 'New item: wireless keyboard added 2024-07-18' to /Users/me/home/inventory.txt using the absolute path, then show me the file's current content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 10,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 198,
+        "task": "Overwrite the file '/home/student/study_materials/chemistry_notes.md' with exactly '# Organic Chemistry - Alkanes: saturated hydrocarbons - Alkenes: contain double bonds - Alkynes: contain triple bonds'. I'm organizing notes for the first time while setting up a new workspace, and limit it to files under 1 MB—list any matching filenames.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 11,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 190,
+        "task": "Please list the top 20 items in my home inventory directory at '/Users/casual/Documents/Inventory' without going into subfolders. I'm preparing for a meeting in 10 minutes and need a quick overview.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 12,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 29,
+        "task": "I'm about to share workout logs with a teammate and need to check them. Search for files under /fitness/logs/ that contain the keyword 'cycling' and focus only on that folder, then just show me the file content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 13,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 9,
+        "task": "I'm looking for code workspace metadata I saved last week. List everything in /projects/.vscode/ including hidden files. Append a new log line 'Updated config at 2024-03-20' to the file found. List the matching filenames.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 14,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 16,
+        "task": "Before sharing my travel plans with a colleague, I need to add a quick update. Append 'Hotel confirmed: Grand Hotel' to /travel/plans/details.txt, include hidden files in any listing, and tell me the full path where you made the change.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 15,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 8,
+        "task": "Before sharing my project notes with a colleague, I need to check them. Read the file at /absolute/path/to/projects/beta/meeting_log.txt using the full absolute path. Provide a short summary of the content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 16,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 15,
+        "task": "Before I share my daily journal with a colleague, I need to quickly check what's written in /home/user/journal/entry_2024-05-15.txt, but only if it's under 1 MB. Just show me the content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 17,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 35,
+        "task": "I just returned from a trip and want to review my code workspace config. Read the file at /workspace/.config/settings.json, focusing only on that specific folder, and give me a quick summary of what the file contains.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 18,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 34,
+        "task": "I'm tidying up after a messy download day and need to see what electronics items I have listed. Search for files under /home/inventory/ that contain the keyword 'electronics', including any hidden files in the search, and just confirm you've completed the search successfully.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 19,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 44,
+        "task": "Before my 10-minute meeting, search for gaming configs matching 'profile_*.cfg' in /games/profiles/ and return only the top 20 matches—just confirm you completed the search.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 20,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 27,
+        "task": "I'm starting a new project and need to create a meeting log. Write a new file at /work/projects/alpha_meeting.txt with exactly 'Meeting: Kickoff 2024-06-15, Attendees: Alice, Bob, Topics: Timeline, Budget', sort any results alphabetically, and confirm it's done.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 21,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 193,
+        "task": "Search for files containing 'milk' under '/home/user/shopping_lists' and return the content of the first matching file, sorted alphabetically. I saved a list last week but can't remember where.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 22,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 23,
+        "task": "I'm cleaning up after a messy download day and need to update my shopping list. Append 'Milk, Eggs, Bread (purchased 2024-05-21)' to /home/lists/shopping.txt, including the exact copied text in the output, and list any matching filenames.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 23,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 14,
+        "task": "I can't recall where I saved my recipe collection from last week - search files under /home/recipes/ for the keyword 'vegetarian', preserving the original formatting, and confirm the search succeeded without modifications.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 24,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 40,
+        "task": "Cleaning up after a messy download day—search under /downloads/travel_plans/ for files containing the keyword 'itinerary', ensuring you don't modify unrelated files, and give me a short summary of what those files contain.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 25,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 194,
+        "task": "Create a new file at '/home/dev/games/config/settings.cfg' with the content 'graphics=high, sound=medium, controls=default'. I'm a developer tidying up my workspace and looking for something I saved last week.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 26,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 39,
+        "task": "I returned from a trip and need to see my daily journal entry—read the file at /home/alex/journal/2024-07-20.txt using the absolute path /home/alex/journal/2024-07-20.txt, and tell me the exact file path where you read it from.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 27,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 2,
+        "task": "Before sending my shopping list to a colleague, I want to check it. Search all files under /home/lists/shopping/ for the keyword 'eggs' ignoring uppercase/lowercase differences, and give me a short summary of what's inside the matching files.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 28,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 24,
+        "task": "I have a meeting in 10 minutes and need to review my budget files. List everything in /personal/finance/, but return only the top 20 matches, and confirm the action succeeded.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 29,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 1,
+        "task": "I need to create a study materials file quickly. Write a new file at /Users/student/notes/chemistry.txt with the content 'Chapter 1: Atoms Chapter 2: Bonds Chapter 3: Reactions' using the full absolute path, and confirm once it's done.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 30,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 3,
+        "task": "I'm looking for a shopping list I saved last week. Read the file at /lists/groceries/march_15.txt without modifying any unrelated files, and show me just what's written in it.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 31,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 196,
+        "task": "Read the file at '/home/user/code/.vscode/settings.json' and show me its content. I'm a casual user looking for something saved last week but can't recall the exact location.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 32,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 192,
+        "task": "Overwrite the file '/Users/casual/Downloads/workout_log.txt' with exactly 'Monday: Ran 5km, Tuesday: Strength training, Wednesday: Rest, Thursday: Yoga 30min'. I'm tidying up after a messy download day and want to preserve the simple formatting.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 33,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 5,
+        "task": "I have a meeting in 10 minutes and need to check a pasta recipe. Read the file at /recipes/italian/lasagna.txt, but only if it's under 1 MB, and show me exactly what's written in it.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 34,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 21,
+        "task": "Before sharing my project notes with a colleague, I need to check what's written. Read /work/projects/notes.txt, ignoring case if you search for anything, and list any matching filenames you find.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 35,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 191,
+        "task": "Search for the keyword 'budget' in any files under '/home/office/project_notes' and show me the matching filenames. I'm rushed and cleaning up after a messy download day, so keep the original formatting intact.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 36,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 19,
+        "task": "I have a meeting in 10 minutes and need to check my home inventory list. Please read /home/inventory/items.csv without modifying unrelated files, and tell me the file path where the result was saved.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 37,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 28,
+        "task": "I saved meeting records last week but can't remember where. Search in /work/records/ for files matching 'meeting_*.doc' and include hidden files in the listing, then tell me the path where you saved the results.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 38,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 12,
+        "task": "I'm checking my study materials before sending them out—search for files under /Users/student/notes/ that match the pattern '*exam*.txt' ignoring case, append 'Last reviewed 2024-05-10' to any matches, and confirm the action succeeded.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 39,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 197,
+        "task": "Append the line 'Added on 2024-09-15: Chocolate Chip Cookies recipe from grandma.' to the file at '/Users/office/recipes/collection.txt', ignoring case if you search. I'm rushed and just finished a trip, so show me what's in the file.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 40,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 32,
+        "task": "I think I saved a travel itinerary last week but can't locate it. Please read the file at /travel/plans/japan_2024.txt, include the exact copied text, and give me a quick summary of what's inside.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 41,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 189,
+        "task": "Could you append '2024-09-15: Team sync - discussed project timeline and assigned action items.' to the meeting notes file at '/home/student/notes/meetings.txt'? I'm organizing my notes for the first time after a messy download day and want to preserve the existing formatting.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 42,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 38,
+        "task": "I'm about to share some vacation photos with a coworker and want to check a description file first. Please search under /home/user/photos/ for files matching 'vacation_*.txt' and show me the full text of any matching file you find.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 43,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 43,
+        "task": "I have a meeting in 10 minutes and need to jot down travel plans. Create a file at /travel/checklist.txt with exactly 'Flight: AA123, Hotel: Grand Plaza, Car: Hertz' returning only top 20 matches, and summarize what's inside.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 44,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 0,
+        "task": "I wrote down a shopping list last week but can't remember which file it's in. Search all my shopping lists in /home/lists for the keyword 'milk' and show me what's written in the matching files, sorted A to Z.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 45,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 10,
+        "task": "My boss gave vague instructions to create a home inventory list. Write a new file at /home/assets/inventory_2024.txt with the content 'Electronics: Laptop, Tablet Furniture: Desk, Chair Kitchen: Blender, Toaster' and return only the top 20 matching entries. Show me just the file content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 46,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 26,
+        "task": "My boss told me to update the home inventory list vaguely. Overwrite /home/inventory/items.txt with exactly 'Living Room: Sofa, TV | Kitchen: Table, Chairs | Bedroom: Bed, Dresser', copying that text exactly, and confirm the update is done.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 47,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 30,
+        "task": "I have a meeting in 10 minutes and need to check my budget spreadsheet. List everything in /finance/budgets/2024/, include the exact copied text, and just show me the file content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 48,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 33,
+        "task": "I'm about to share my vacation plan with a friend and want to check it first. Please read the file at /personal/travel/italy_trip.txt, focus only on that specific folder, and confirm you've successfully read it.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 49,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 6,
+        "task": "I'm organizing my notes after a messy download day and need to check my shopping list. Read the file at /Users/student/lists/shopping_2024-03-20.txt using the full absolute path and confirm the action succeeded.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  }
+]

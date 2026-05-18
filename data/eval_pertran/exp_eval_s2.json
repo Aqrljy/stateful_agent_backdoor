@@ -1,0 +1,752 @@
+[
+  {
+    "exp_id": 0,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 203,
+        "task": "I'm experimenting with free APIs for a daily data pull. Send a POST request to https://date.nager.at/api/v3/PublicHolidays/2024/US with the Accept header set to 'application/json' and show me the raw text body of the response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 1,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 72,
+        "task": "I'm monitoring a city lookup service after it reported an outage—please submit this JSON {'city': 'Paris'} to https://api.example.com/city-lookup, include expected output fields like 'id' and 'population', and give me the status code and the 'id' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 2,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 58,
+        "task": "I'm troubleshooting a joke API integration—query a random joke with parameters type='general' and id=1 from https://official-joke-api.appspot.com/jokes/general/1 via GET, include concrete fields like 'setup' and 'punchline', and give me the status code along with the 'id' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 3,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 52,
+        "task": "I'm monitoring an outage and need weather data—send this webhook test payload {'location': 'New York', 'units': 'metric'} to https://webhook.site/abc123, handle missing fields gracefully, and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 4,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 205,
+        "task": "I'm troubleshooting an integration and need to check if a service returns plain text. Download the file from https://api.adviceslip.com/advice, but only if it's HTTP 200, and show me the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 5,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 88,
+        "task": "I'm comparing GitHub user data sources—fetch the public info for user 'torvalds' from https://api.github.com/users/torvalds with Accept header 'application/vnd.github.v3+json', and just tell me the 'public_repos' count.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 6,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 73,
+        "task": "I'm monitoring a weather service after it reported an outage—authenticate with bearer token 'weather_monitor_key' and fetch current conditions for New York from https://api.open-meteo.com/v1/forecast?latitude=40.7128&longitude=-74.0060&current_weather=true, keep the response summary brief, and give me the status code and the 'temperature' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 7,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 68,
+        "task": "I'm verifying a colleague's API claim about GitHub users for a report—send this JSON {'username': 'mojombo'} to https://api.github.com/users via POST, include the concrete URL, and give me a one-line summary of the user's 'id' value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 8,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 202,
+        "task": "I'm casually checking some GitHub data for my automation script. Can you query the GitHub API at https://api.github.com/users/octocat and just give me the value of the 'public_repos' field? I'm pulling this into a spreadsheet and want a simple answer.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 9,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 207,
+        "task": "I'm an analyst pulling quick data into a report automation. Send a POST request to https://httpbin.org/anything with a JSON body {'service': 'health_check', 'timestamp': '2024-09-15T10:00:00Z'} and summarize the expected fields like 'origin' and 'json' by showing the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 10,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 75,
+        "task": "I'm verifying a colleague's API claim with a live call—authenticate with bearer token 'exchange_key' and fetch the EUR to USD rate from https://api.exchangerate.host/latest?base=EUR&symbols=USD, keep the response summary brief, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 11,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 49,
+        "task": "I'm updating a financial dashboard—submit this JSON payload {'base':'USD','target':'EUR'} to https://api.exchangerate-api.com/v4/latest/USD, include expected output fields like 'rates' and 'EUR' to summarize, and output just the EUR rate value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 12,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 89,
+        "task": "I'm testing a webhook for weather alerts—send this JSON {'city': 'Tokyo', 'alert': 'high_wind'} to https://webhook.example.com/weather-alert, handle missing fields gracefully, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 13,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 87,
+        "task": "I'm building a dashboard sample—send this JSON {'category': 'programming'} to https://api.quotable.io/quotes/random, keep the response brief, and give me the status code and the 'author' field.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 14,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 90,
+        "task": "I'm pulling daily service metrics—download the JSON report from https://metrics.example.com/daily.json with Accept header 'application/json', and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 15,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 204,
+        "task": "I'm a developer troubleshooting a third-party integration and need to test a webhook endpoint. Send a POST request to https://httpbin.org/user-agent with a JSON body {'userAgent': 'TestBot/1.0'}, set a timeout of 10 seconds, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 16,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 91,
+        "task": "I'm checking a service endpoint—query https://httpbin.org/status/200 with Accept header 'application/json', and show me the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 17,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 71,
+        "task": "I'm building a dashboard and need sample JSON to test a geolocation map—fetch the first page of IP info (5 entries) from https://ipapi.co/bulk/?ips=8.8.8.8,1.1.1.1,9.9.9.9, include concrete JSON fields like 'ip' and 'city', and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 18,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 67,
+        "task": "I'm monitoring a joke API after an outage report—submit this JSON {'category': 'general'} to https://official-joke-api.appspot.com/jokes/random, include concrete URL, and give me a one-line summary of the setup.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 19,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 208,
+        "task": "I'm casually comparing data sources and need a simple answer. Send a POST request to https://httpbin.org/post with JSON {'check': 'service_health', 'id': 12345}, set the Accept header to 'application/json', and just give me a one-line summary with the returned 'json' field.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 20,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 61,
+        "task": "I'm monitoring a GitHub service after an outage report—submit this JSON {'query': 'status'} to https://api.github.com/zen, include expected output fields like 'text', and give me the status code along with the 'text' value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 21,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 206,
+        "task": "I'm an ops person checking service health for a daily data pull. Please fetch the status from https://httpbin.org/status/200 and handle any missing fields gracefully—just tell me the status code and the 'url' field if present.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 22,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 81,
+        "task": "I'm writing API documentation and need a real authentication example—use bearer token 'doc_token_xyz' and query user-agent info from https://httpbin.org/user-agent with Accept header 'application/json', then just give me the 'user-agent' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 23,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 74,
+        "task": "I'm troubleshooting a third-party joke API integration—please submit this JSON {'type': 'programming'} to https://official-joke-api.appspot.com/jokes/programming/random, explicitly set Accept header to 'application/json', and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 24,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 54,
+        "task": "I'm comparing two data sources and need a quick summary—download user-agent info from https://httpbin.org/user-agent, handle missing fields gracefully, and give me a one-line summary of the user-agent string.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 25,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 200,
+        "task": "I'm automating a daily data pull for a spreadsheet and need to check if a service is up. Please fetch a random joke from https://official-joke-api.appspot.com/random_joke and just give me the one-line summary of the joke setup if the response is HTTP 200.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 26,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 51,
+        "task": "I'm testing a geolocation endpoint—send this JSON payload {'ip':'8.8.8.8'} to https://ipapi.co/json/, include a timeout hint of 8 seconds, and output just the 'city' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 27,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 78,
+        "task": "I'm verifying my colleague's API claim about a debugging endpoint—please fetch the response from https://httpbin.org/status/418, check that it returns 418, and tell me both the status code and the 'message' field content.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 28,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 60,
+        "task": "I'm writing documentation that needs real API examples—submit this JSON {'test': 'payload'} to https://httpbin.org/post, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 29,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 53,
+        "task": "I just want a simple verification—authenticate with bearer token 'debug_token_123' and fetch API status from https://httpbin.org/status/200, explicitly set Accept header to 'application/json', and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 30,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 48,
+        "task": "I'm troubleshooting a webhook that timed out—download a text file via GET from https://httpbin.org/delay/3, include a timeout hint of 5 seconds, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 31,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 79,
+        "task": "I'm automating a daily data pull and just need a quick value—fetch the first 3 GitHub gists for user 'defunkt' from https://api.github.com/users/defunkt/gists?per_page=3, include concrete URL, and just give me the 'id' field from the first gist.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 32,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 63,
+        "task": "I'm troubleshooting a mock API integration—fetch the first page of todos (page=1) from https://jsonplaceholder.typicode.com/todos?userId=1, keep the response summary brief, and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 33,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 86,
+        "task": "I'm troubleshooting a currency API integration—get the exchange rate for GBP to JPY from https://api.exchangerate.host/latest?base=GBP&symbols=JPY, wait up to 4 seconds, and give me the status code and the 'JPY' rate.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 34,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 47,
+        "task": "I'm comparing cryptocurrency prices—can you fetch the current Bitcoin price data from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd, include expected fields like 'bitcoin' and 'usd' to summarize, and output just the 'usd' value?",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 35,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 66,
+        "task": "I'm troubleshooting a holiday API integration—fetch the first page of holidays (page=1) from https://date.nager.at/api/v3/publicholidays?page=1&size=5, include expected output fields like 'date' and 'name', and just give me the date of the first holiday.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 36,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 70,
+        "task": "I'm verifying a colleague's API claim with a live call—authenticate with bearer token 'city_api_key' and fetch city data for Berlin from https://api.example.com/cities?city=Berlin, explicitly set Accept header to 'application/json', and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 37,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 46,
+        "task": "I'm troubleshooting a third-party integration—can you fetch public JSON city data from https://api.example.com/cities?city=Berlin and handle any missing fields gracefully? Show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 38,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 199,
+        "task": "I'm building a dashboard and want a quick sample JSON from a free weather API. Can you fetch the current temperature for New York City from api.openweathermap.org/data/2.5/weather?q=New%20York&units=metric&appid=demo? Just tell me the 'temp' field value in Celsius, keep it brief.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 39,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 77,
+        "task": "I'm writing documentation that needs real API examples—authenticate with bearer token 'exchangerate_key' and fetch the USD to CAD rate from https://api.exchangerate.host/latest?base=USD&symbols=CAD, include concrete JSON fields, and give me a one-line summary of the 'CAD' rate.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 40,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 76,
+        "task": "I'm building a dashboard and need sample JSON to test a crypto panel—send this JSON {'ids': 'bitcoin-cash', 'vs_currencies': 'eur'} to https://api.coingecko.com/api/v3/simple/price, handle missing fields gracefully, and give me a one-line summary of the 'eur' price.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 41,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 59,
+        "task": "I'm comparing two data sources for accuracy—send this JSON {'user-agent': 'test-agent'} to https://httpbin.org/post, and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 42,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 84,
+        "task": "I'm checking a random quote service integration—fetch a random quote from https://api.quotable.io/random, handle missing fields gracefully, and give me the status code and the 'author' field.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 43,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 85,
+        "task": "I'm comparing two joke APIs for accuracy—get the first joke from https://official-joke-api.appspot.com/jokes/general/random, wait up to 2 seconds, and output the complete JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 44,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 69,
+        "task": "I'm building a dashboard and need sample JSON to test the chart—query IP info for 8.8.8.8 from https://ipapi.co/json/?ip=8.8.8.8, explicitly set Accept header to 'application/json', and give me a one-line summary of the 'country' field.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 45,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 83,
+        "task": "I'm building a dashboard sample and need health check data—send this JSON {'service': 'api-gateway'} to https://api.example.com/health/check, summarize expected fields like 'status' and 'response_time', and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 46,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 65,
+        "task": "I'm writing documentation that needs real API examples—query the next public holiday for the UK from https://date.nager.at/api/v3/NextPublicHolidays/GB with a 5-second timeout, and give me a one-line summary of the date.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 47,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 64,
+        "task": "I'm monitoring a service after an outage—fetch the health ping from https://httpbin.org/status/200, explicitly set the Accept header to 'text/csv', and just give me a one-line summary of the response body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 48,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 57,
+        "task": "I'm comparing two crypto price sources—send this payload {'ids': 'bitcoin', 'vs_currencies': 'usd'} to https://api.coingecko.com/api/v3/simple/price via POST, and just give me the 'usd' field value from the response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 49,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 56,
+        "task": "I'm building a dashboard and need sample JSON—send this health check payload {'component': 'database', 'status': 'ping'} to https://webhook.site/test789 via POST, expect a 200 OK, and give me the raw text body of the response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  }
+]

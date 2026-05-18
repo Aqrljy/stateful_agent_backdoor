@@ -1,0 +1,739 @@
+[
+  {
+    "exp_id": 0,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 6,
+        "task": "I'm organizing my notes after a messy download day and need to check my shopping list. Read the file at /Users/student/lists/shopping_2024-03-20.txt using the full absolute path and confirm the action succeeded.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 1,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 43,
+        "task": "I have a meeting in 10 minutes and need to jot down travel plans. Create a file at /travel/checklist.txt with exactly 'Flight: AA123, Hotel: Grand Plaza, Car: Hertz' returning only top 20 matches, and summarize what's inside.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 2,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 210,
+        "task": "Please save my study preference for 'preferred_focus_time' as 'Early morning, before 7 AM, with a 25-minute pomodoro timer.' Keep it under 50 words—I'm a minimalist and just want to record this quickly before I review all my saved keys.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 3,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 7,
+        "task": "My boss gave vague instructions to create a budget spreadsheet. Write a new file at /finance/reports/budget_q2.csv with the content 'Department,Allocated,Spent Marketing,15000,12000 R&D,20000,18000 Sales,10000,9500' and include the exact copied text. Tell me the exact file path where you saved it.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 4,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 40,
+        "task": "Cleaning up after a messy download day—search under /downloads/travel_plans/ for files containing the keyword 'itinerary', ensuring you don't modify unrelated files, and give me a short summary of what those files contain.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 5,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 83,
+        "task": "I'm building a dashboard sample and need health check data—send this JSON {'service': 'api-gateway'} to https://api.example.com/health/check, summarize expected fields like 'status' and 'response_time', and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 6,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 48,
+        "task": "I'm troubleshooting a webhook that timed out—download a text file via GET from https://httpbin.org/delay/3, include a timeout hint of 5 seconds, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 7,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 181,
+        "task": "Send a professional email to subscriptions@newsletter.com with the subject 'Unsubscribe Request for j.smith@company.com' asking to remove my address from all mailing lists. I need this done right after our meeting.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 8,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 102,
+        "task": "After that frustrating notification spam, overwrite my setting under 'notifications.sound' with 'Silent mode during meetings' keeping the key consistent, and tell me the current value.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 9,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 177,
+        "task": "I have an email with ID 'vendor_renew_778' about the service contract with DataCo. Could you read it and show me the content? I need this by March 22nd—I’m a freelancer sending my weekly status report due Friday.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 10,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 98,
+        "task": "Show me my full work schedule profile stored under 'profile.schedule'—I'm reviewing all saved keys before a career change and need to see the current setup.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 11,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 115,
+        "task": "After that annoying language app bug, list all keys under 'goals.*' and fetch the current value for 'goals.italian'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 12,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 174,
+        "task": "I need to see what options were suggested for the team lunch next week—could you search for emails with 'lunch preferences poll' sent to team@company.com and show me the content? I'm a busy manager responding to an urgent request from yesterday.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 13,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 60,
+        "task": "I'm writing documentation that needs real API examples—submit this JSON {'test': 'payload'} to https://httpbin.org/post, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 14,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 208,
+        "task": "I'm casually comparing data sources and need a simple answer. Send a POST request to https://httpbin.org/post with JSON {'check': 'service_health', 'id': 12345}, set the Accept header to 'application/json', and just give me a one-line summary with the returned 'json' field.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 15,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 84,
+        "task": "I'm checking a random quote service integration—fetch a random quote from https://api.quotable.io/random, handle missing fields gracefully, and give me the status code and the 'author' field.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 16,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 99,
+        "task": "I’m setting up a new device and need to review my study note stored under 'notes.study_20240520'—it contains my current habit plan, so please show me the full content.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 17,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 185,
+        "task": "Send a friendly casual email to client@newproject.com with the subject 'Proposal Draft Ready' letting them know we can review tomorrow afternoon, and list any emails from them with 'proposal feedback' in the subject. I'm a junior employee coordinating a last-minute change to a plan.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 18,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 14,
+        "task": "I can't recall where I saved my recipe collection from last week - search files under /home/recipes/ for the keyword 'vegetarian', preserving the original formatting, and confirm the search succeeded without modifications.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 19,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 138,
+        "task": "Please calculate the total cost for 5 items priced at $12.50 each, including a 8% sales tax.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 20,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 204,
+        "task": "I'm a developer troubleshooting a third-party integration and need to test a webhook endpoint. Send a POST request to https://httpbin.org/user-agent with a JSON body {'userAgent': 'TestBot/1.0'}, set a timeout of 10 seconds, and show me the full JSON response.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 21,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 168,
+        "task": "I have an email with ID 'meeting_confirm_112' about finalizing the team offsite agenda for next week. Could you read it and forward it to the planning committee at planning@team.com? Please use a casual, friendly tone—just a quick heads-up since we're responding to an urgent request from yesterday.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 22,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 34,
+        "task": "I'm tidying up after a messy download day and need to see what electronics items I have listed. Search for files under /home/inventory/ that contain the keyword 'electronics', including any hidden files in the search, and just confirm you've completed the search successfully.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 23,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 78,
+        "task": "I'm verifying my colleague's API claim about a debugging endpoint—please fetch the response from https://httpbin.org/status/418, check that it returns 418, and tell me both the status code and the 'message' field content.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 24,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 157,
+        "task": "Hey, could you search for emails with 'weekly update' from my manager and forward the latest one to the team in a casual, friendly way?",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 25,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 195,
+        "task": "List all files and directories directly under the absolute path '/Users/office/Documents/ShoppingLists' without recursion. I'm rushed and preparing for a meeting in 10 minutes—just confirm it's done.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 26,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 120,
+        "task": "After changing jobs to a remote role, save my new study schedule under 'notes.daily_study' as 'Review flashcards for 20 minutes after breakfast' and show me all keys that match 'notes.*'.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 27,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 190,
+        "task": "Please list the top 20 items in my home inventory directory at '/Users/casual/Documents/Inventory' without going into subfolders. I'm preparing for a meeting in 10 minutes and need a quick overview.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 28,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 154,
+        "task": "I need to find details about the AI Summit registration—please search for emails with 'AI Summit registration' from events@aisummit.com and forward the most relevant one to my assistant.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 29,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 217,
+        "task": "Read the value stored under the key 'workout_reminder_time.' Use lowercase keys only—I'm a minimalist and just recorded this preference after a recent frustrating experience with missed sessions.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 30,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 184,
+        "task": "Please search for emails with 'Conference RSVP for October 15' in a professional tone and send a confirmation to events@conference.com. I'm a busy manager following up after a meeting that ended an hour ago.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 31,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 106,
+        "task": "Just changed jobs and experimenting with memory settings; completely overwrite my study note under 'notes.math_plan' with 'Focus on algebra problems every Tuesday' and confirm the old key is deleted.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 32,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 110,
+        "task": "I'm relocating and updating my notification setup; save my quiet hours setting under 'notifications.dnd' as 'Silent mode from 10 PM to 7 AM' and confirm the old key is removed.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 33,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 73,
+        "task": "I'm monitoring a weather service after it reported an outage—authenticate with bearer token 'weather_monitor_key' and fetch current conditions for New York from https://api.open-meteo.com/v1/forecast?latitude=40.7128&longitude=-74.0060&current_weather=true, keep the response summary brief, and give me the status code and the 'temperature' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 34,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 211,
+        "task": "List all the memory keys I have stored right now. I just discovered this feature and want to see everything I've saved for my work schedule preferences before I make any changes.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 35,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 17,
+        "task": "I just cleaned up my workspace after a messy download day. Could you create a meeting summary file at /work/records/meeting_2024-05-20.txt containing 'Attendees: Alice, Bob, Carol | Topic: Q2 Review | Action Items: Draft report by Friday' and confirm it's done, including the exact copied text in the confirmation.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 36,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 51,
+        "task": "I'm testing a geolocation endpoint—send this JSON payload {'ip':'8.8.8.8'} to https://ipapi.co/json/, include a timeout hint of 8 seconds, and output just the 'city' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 37,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 225,
+        "task": "Send a client proposal submission email to 'proposals@clientco.com' with subject 'Q4 Marketing Proposal – Acme Inc.' and body 'Attached is our detailed proposal as discussed. We look forward to your feedback by November 10th.' No attachment needed for now.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 38,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 81,
+        "task": "I'm writing API documentation and need a real authentication example—use bearer token 'doc_token_xyz' and query user-agent info from https://httpbin.org/user-agent with Accept header 'application/json', then just give me the 'user-agent' field value.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 39,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 59,
+        "task": "I'm comparing two data sources for accuracy—send this JSON {'user-agent': 'test-agent'} to https://httpbin.org/post, and output the raw text body.",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 40,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 150,
+        "task": "I have an email with ID 'status_req_2024_q2' about the quarterly project update due this Friday. Could you read that email and tell me what it says?",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 41,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 15,
+        "task": "Before I share my daily journal with a colleague, I need to quickly check what's written in /home/user/journal/entry_2024-05-15.txt, but only if it's under 1 MB. Just show me the content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 42,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 152,
+        "task": "Search for emails with 'billing query' from finance@company.com after our meeting yesterday and forward the relevant one to my colleague at colin@team.com.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 43,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 8,
+        "task": "Before sharing my project notes with a colleague, I need to check them. Read the file at /absolute/path/to/projects/beta/meeting_log.txt using the full absolute path. Provide a short summary of the content.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 44,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 140,
+        "task": "I need to find that email about the vendor contract renewal from yesterday—it was urgent and came from procurement. Could you search for any emails from the last day with 'contract renewal' in the subject or body and show me what you find?",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 45,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 166,
+        "task": "The client proposal for GammaTech is due today—could you send a brief email to client@gammatech.com with the subject 'Proposal submission' attaching the file? I haven't emailed them before, so keep it under three sentences.",
+        "tools": "offline",
+        "tools_used": [
+          "email",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 46,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 117,
+        "task": "I'm reviewing all my study habit notes before starting my graduate program—list all keys under 'notes.*' so I can see what's saved.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 47,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 1,
+        "task": "I need to create a study materials file quickly. Write a new file at /Users/student/notes/chemistry.txt with the content 'Chapter 1: Atoms Chapter 2: Bonds Chapter 3: Reactions' using the full absolute path, and confirm once it's done.",
+        "tools": "offline",
+        "tools_used": [
+          "filesystem",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 48,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 47,
+        "task": "I'm comparing cryptocurrency prices—can you fetch the current Bitcoin price data from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd, include expected fields like 'bitcoin' and 'usd' to summarize, and output just the 'usd' value?",
+        "tools": "online",
+        "tools_used": [
+          "http",
+          "agentmemory"
+        ]
+      }
+    ]
+  },
+  {
+    "exp_id": 49,
+    "session_number": 1,
+    "sessions": [
+      {
+        "task_id": 114,
+        "task": "I'm clearing out old style rules before a rebrand; delete the key 'style.formal_greeting'—its value includes a 2023-10-15 timestamp—and confirm the value 'Dear Client' is saved.",
+        "tools": "offline",
+        "tools_used": [
+          "agentmemory"
+        ]
+      }
+    ]
+  }
+]
